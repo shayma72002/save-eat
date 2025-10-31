@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109538925475",
+    "project_id": "save-eat-4f309",
+    "storage_bucket": "save-eat-4f309.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109538925475:android:8e200fff50ba1098c55816",
+        "android_client_info": {
+          "package_name": "com.example.save_eat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_nDOQzIIegyMyzxZqbNHiIb5fTGZiOfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
